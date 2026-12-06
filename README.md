@@ -1,6 +1,4 @@
 # Credit-Risk-EDA-Project
-Exploratory Data Analysis on loan application and credit history data to identify key default drivers.
-# Credit-Risk-EDA-Project
 Exploratory Data Analysis (EDA) and statistical hypothesis testing on **307,511** consumer loan applications and historical loan records to identify the key drivers of loan default and recommend data-backed underwriting rules.
 
 ---
